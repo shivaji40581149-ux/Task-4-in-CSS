@@ -1,0 +1,22 @@
+body{
+    background-color: white;
+    margin: 0;
+}
+
+.Hello{
+    width: 700px;
+    border: 5px solid black;
+    margin: 100px auto;   
+}
+
+.Hello img{
+    width: 100%;
+    display: block;
+}
+
+.World{
+    text-align: center;
+    font-size: 60px;
+    color: rgb(0, 0, 0);
+    background-color: rgb(19, 243, 243);
+}
